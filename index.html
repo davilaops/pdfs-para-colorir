@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorirKids</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="1.webp" type="image/x-icon">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>🎨 ColorirKids</h1>
+                </div>
+                <nav class="nav">
+                    <button onclick="scrollToSection('sobre')" class="nav-link">Sobre</button>
+                    <button onclick="scrollToSection('beneficios')" class="nav-link">Benefícios</button>
+                    <button onclick="scrollToSection('depoimentos')" class="nav-link">Depoimentos</button>
+                    <button onclick="handlePurchase()" class="btn-purchase-nav"><a href="https://pay.kiwify.com.br/ZkRplUx">Comprar Agora</a></button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Transforme a hora de colorir em uma aventura educativa!</h1>
+                    <p class="hero-subtitle">São 35 desenhos Cristões para desenvolver a criatividade, coordenação motora e concentração das crianças. Download imediato!</p>
+                    <button onclick="handlePurchase()" class="btn-hero"><a href="https://pay.kiwify.com.br/ZkRplUx">🎨 Comece a Colorir Agora!</a></button>
+                </div>
+                <div class="hero-image">
+                    <img src="1.webp" alt="Capa do PDF de colorir com desenhos alegres para crianças" class="product-image">
+                    <div class="badge-new">NOVO!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section class="offer-section">
+        <div class="container">
+            <div class="offer-content">
+                <h2 class="offer-title">🔥 OFERTA ESPECIAL POR TEMPO LIMITADO!</h2>
+                <div class="price-container">
+                    <span class="old-price">R$ 49,90</span>
+                    <span class="new-price">R$ 17,90</span>
+                    <div class="discount-badge">64% OFF</div>
+                </div>
+
+                <!-- Countdown Timer -->
+                <div class="countdown-container">
+                    <p class="countdown-text">⏰ Oferta expira em:</p>
+                    <div class="countdown">
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="hours">00</div>
+                            <p class="countdown-label">Horas</p>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="minutes">00</div>
+                            <p class="countdown-label">Min</p>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="seconds">00</div>
+                            <p class="countdown-label">Seg</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button onclick="handlePurchase()" class="btn-offer"><a href="https://pay.kiwify.com.br/ZkRplUx">🛒 GARANTIR MINHA OFERTA AGORA!</a></button>
+                <p class="guarantee-text">✅ Download imediato • ✅ Garantia de 7 dias • ✅ Suporte 24h</p>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Product Preview -->
+    <section id="sobre" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O que você vai receber</h2>
+                <p class="section-subtitle">São 35 desenhos únicos divididos em categorias especiais</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="/desenho-de-animais-para-colorir.jpg" alt="Desenhos de animais para colorir" class="product-card-image">
+                    <h3 class="product-card-title">🐾 Animais</h3>
+                    <p class="product-card-description">25 desenhos de animais fofos e educativos</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="/desenho-de-princesas-para-colorir.jpg" alt="Desenhos de princesas para colorir" class="product-card-image">
+                    <h3 class="product-card-title">👑 Princesas</h3>
+                    <p class="product-card-description">25 desenhos de princesas e contos de fada</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="/desenho-educativo-n-meros-para-colorir.jpg" alt="Desenhos educativos com números para colorir" class="product-card-image">
+                    <h3 class="product-card-title">🔢 Educativos</h3>
+                    <p class="product-card-description">25 desenhos com números e letras</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="/desenho-de-natureza-para-colorir.jpg" alt="Desenhos de natureza para colorir" class="product-card-image">
+                    <h3 class="product-card-title">🌳 Natureza</h3>
+                    <p class="product-card-description">25 desenhos de plantas e paisagens</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="beneficios" class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Por que escolher nossos PDFs?</h2>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🧠</div>
+                    <h3 class="benefit-title">Desenvolvimento Cognitivo</h3>
+                    <p class="benefit-description">Estimula a concentração, coordenação motora e criatividade</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">📚</div>
+                    <h3 class="benefit-title">Aprendizado Divertido</h3>
+                    <p class="benefit-description">Combina diversão com educação de forma natural</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">👨‍👩‍👧‍👦</div>
+                    <h3 class="benefit-title">Tempo em Família</h3>
+                    <p class="benefit-description">Atividade perfeita para pais e filhos fazerem juntos</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3 class="benefit-title">Economia</h3>
+                    <p class="benefit-description">Muito mais barato que livros físicos de colorir</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🖨️</div>
+                    <h3 class="benefit-title">Imprima Quantas Vezes Quiser</h3>
+                    <p class="benefit-description">Sem limite de impressões, use sempre que precisar</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3 class="benefit-title">Download Imediato</h3>
+                    <p class="benefit-description">Receba na hora e comece a usar imediatamente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonus Offer Section -->
+    <section class="bonus-offer">
+      <div class="container">
+        <div class="bonus-content">
+          <h2 class="bonus-title">🎁 Oferta Bônus Exclusiva!</h2>
+          <p class="bonus-subtitle">Ao comprar hoje, você recebe <strong>+ 4 Conteúdos extras</strong></p>
+
+          <div class="bonus-items">
+            <div class="bonus-item">✨ CARTÕES BÍBLICOS PARA MEMORIZAÇÃO</div>
+            <div class="bonus-item">✨ DESAFIO BÍBLICO DE 7 DIAS</div>
+            <div class="bonus-item">✨ LIVRO DE ATIVIDADES CRISTÃS EXTRA</div>
+            <div class="bonus-item">✨ PLANNER DEVOCIONAL INFANTIL</div>
+          </div>
+
+          <button onclick="handlePurchase()" class="btn-bonus">
+            <a href="https://pay.kiwify.com.br/iVjJqZM">🛒 QUERO MEU BÔNUS AGORA!</a>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="depoimentos" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O que os pais estão dizendo</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="/foto-de-m-e-sorrindo.jpg" alt="Foto de mãe sorrindo" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Maria Silva</h4>
+                            <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Minha filha de 5 anos ama! Ela fica concentrada por horas colorindo. Melhor compra que já fiz!"</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="/foto-de-pai-sorrindo.jpg" alt="Foto de pai sorrindo" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">João Santos</h4>
+                            <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Excelente qualidade! Os desenhos são lindos e educativos. Meu filho aprendeu os números colorindo."</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="/foto-de-m-e-feliz.jpg" alt="Foto de mãe feliz" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Ana Costa</h4>
+                            <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Salvou meus fins de semana! As crianças ficam entretidas e eu tenho um tempinho para mim."</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="/foto-de-casal-sorrindo.jpg" alt="Foto de casal sorrindo" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Carlos & Lucia</h4>
+                            <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Nossos gêmeos de 4 anos adoram! Colorimos juntos toda tarde. Momento especial da família."</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="/foto-de-av--sorrindo.jpg" alt="Foto de avó sorrindo" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Dona Rosa</h4>
+                            <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Comprei para meus netos. Eles ficam horas colorindo quando vêm me visitar. Recomendo!"</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="/foto-de-professora-sorrindo.jpg" alt="Foto de professora sorrindo" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Profª. Carla</h4>
+                            <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">"Uso na minha sala de aula. As crianças amam e os pais elogiam. Material de excelente qualidade!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="final-cta-content">
+                <h2 class="final-cta-title">Não perca esta oportunidade única!</h2>
+                <p class="final-cta-subtitle">35 desenhos por apenas R$ 17,90. Oferta por tempo limitado!</p>
+
+                <div class="final-countdown-container">
+                    <p class="final-countdown-text">⏰ Restam apenas:</p>
+                    <div class="final-countdown">
+                        <div class="final-countdown-item">
+                            <div class="final-countdown-number" id="final-hours">00</div>
+                            <p class="final-countdown-label">Horas</p>
+                        </div>
+                        <div class="final-countdown-item">
+                            <div class="final-countdown-number" id="final-minutes">00</div>
+                            <p class="final-countdown-label">Min</p>
+                        </div>
+                        <div class="final-countdown-item">
+                            <div class="final-countdown-number" id="final-seconds">00</div>
+                            <p class="final-countdown-label">Seg</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button onclick="handlePurchase()" class="btn-final-cta"><a class="rodape" href="https://pay.kiwify.com.br/ZkRplUx">🛒 QUERO GARANTIR AGORA POR R$ 17,90!</a></button>
+
+                <div class="final-guarantees">
+                    <p>✅ Download imediato após o pagamento</p>
+                    <p>✅ Garantia incondicional de 7 dias</p>
+                    <p>✅ Suporte 24 horas por dia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">🎨 ColorirKids</h3>
+                    <p class="footer-text">Desenvolvendo a criatividade das crianças através da arte de colorir.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Contato</h4>
+                    <p class="footer-text">📧 erickdavila.dev@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Garantias</h4>
+                    <p class="footer-text">✅ Download imediato</p>
+                    <p class="footer-text">✅ Garantia de 7 dias</p>
+                    <p class="footer-text">✅ Suporte 24h</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ColorirKids. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
